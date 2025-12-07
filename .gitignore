@@ -1,0 +1,46 @@
+# React / Node.js
+node_modules/
+build/
+dist/
+.vscode/
+.DS_Store
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment files (keep .env.example, ignore everything else)
+.env
+.env.*
+!.env.example
+
+# FastAPI / Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+ENV/
+*.sqlite3
+*.db
+*.log
+instance/
+*.egg-info/
+
+# IDE
+.idea/
+*.swp
+*.swo
+
+# Others
+*.bak
+*.tmp
+
+# Frontend build
+frontend/dist/
+frontend/node_modules/
+
+# Backend
+backend/__pycache__/
+backend/*.db
+backend/*.sqlite3
+backend/*.log
